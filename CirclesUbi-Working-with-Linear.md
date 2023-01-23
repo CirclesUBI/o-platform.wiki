@@ -2,7 +2,9 @@
 
 - [CirclesUbi Working with Linear](#circlesubi-working-with-linear)
 - [Linear.app](#linearapp)
+  - [What is it?](#what-is-it)
   - [Where is it?](#where-is-it)
+  - [How we use it](#how-we-use-it)
 - [Teams used in Linear](#teams-used-in-linear)
 - [How to Read the Linear 'Issues' View](#how-to-read-the-linear-issues-view)
   - [Issue Statuses for `App` Team](#issue-statuses-for-app-team)
@@ -20,9 +22,19 @@
 
 # Linear.app
 
+## What is it?
+
+Linear.app is a Project Management Tool that helps keeping track of everything that needs to be done.
+
 ## Where is it?
 
 CirclesUbi Linear App Link: https://linear.app/circlesubi
+
+## How we use it
+
+We are currently using it in 'Kanban' Mode. Meaning that as Issues are created, we assign them to people and work on them as soon as we can.
+
+At some point we may need to switch again to using Scrum, especially if the workload and/or the size of the team is increasing.
 
 # Teams used in Linear
 
