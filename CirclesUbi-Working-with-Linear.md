@@ -110,7 +110,7 @@ This is for any Issues that have been cancelled at any time. Just to keep track.
 
 1. Create a new Issue for the Team `App` ( keyboard shortcut `c` )
 2. Enter a short but descriptive Title
-3. Add your Description using the `User Story Methology`
+3. Add your Description using the `[User Story Method](https://blog.okfn.org/2017/04/26/oki-agile-how-to-create-and-manage-user-stories/)`
 4. Add Attachments of Screenshots or Files if needed
 5. Choose A Label 'Bug, Improvement..'
 6. IF the Issue has a specific Priority, select a Priority
