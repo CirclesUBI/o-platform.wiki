@@ -1,6 +1,3 @@
-# Working with Linear
-
-- [Working with Linear](#working-with-linear)
 - [Linear.app](#linearapp)
   - [What is it?](#what-is-it)
   - [Where is it?](#where-is-it)
