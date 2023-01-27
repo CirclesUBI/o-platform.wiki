@@ -1,7 +1,7 @@
 - [Linear.app](#linearapp)
   - [What is it?](#what-is-it)
   - [Where is it?](#where-is-it)
-  - [How do we use it](#how-do-we-use-it)
+  - [How do we use it?](#how-do-we-use-it)
 - [Teams used in Linear](#teams-used-in-linear)
 - [How to Read the Linear 'Issues' View](#how-to-read-the-linear-issues-view)
   - [Issue Statuses for `App` Team](#issue-statuses-for-app-team)
