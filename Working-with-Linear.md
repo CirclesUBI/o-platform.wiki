@@ -36,11 +36,11 @@ At some point we may need to switch again to using Scrum, especially if the work
 # Teams used in Linear
 
 - The Dev Team for everything frontend/ and backend code related is called `App`
-  - At this point in Time the Team consists of Daniel, Thorsten, Jon, and Ingo.
+  - At this point in Time the Team consists of Daniel, Thorsten, Jon, Ingo, and Dacian.
 - The Circles Indonesia Business Team is called `Circles Indonesia`
   - At this point in Time this Team consists of Manu
 - The Team for the CirclesUbi Dev's Internal Issues is called `Meta`
-  - At this point in Time the Team consists of Daniel, Thorsten, Jon, and Ingo.
+  - At this point in Time the Team consists of Daniel, Thorsten, Jon, Ingo, and Dacian.
 
 # How to Read the Linear 'Issues' View
 
