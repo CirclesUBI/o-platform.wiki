@@ -9,7 +9,7 @@
     - [Backlog](#backlog)
     - [To Do](#to-do)
     - [In Progress](#in-progress)
-    - [Deployment](#deployment)
+    - [On Dev](#on-dev)
     - [Ready for Testing](#ready-for-testing)
     - [Reopened](#reopened)
     - [Done](#done)
@@ -66,9 +66,10 @@ All Issues that have been properly estimated, and are about to be worked on with
 
 When a Developer starts working on a Issue, he will move it into this status.
 
-### Deployment
+### On Dev
 
-When a Developer has commited his Changes for a Issue and the code is on it's way to the `next` branch, this is the status.
+When a Developer has commited his Changes for a Issue and the code is pulled into the Dev branch and on https://dev.circlesubi.id.
+The Developer is testing his change there and if its validated, opens a PR to merge into the `next` branch.
 
 ### Ready for Testing
 
