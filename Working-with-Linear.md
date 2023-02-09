@@ -73,6 +73,7 @@ When a Developer starts working on a Issue, he will move it into this status.
 
 When a Developer has committed his Changes for a Issue and the code is pulled into the Dev branch and on https://dev.circlesubi.id.
 The Developer is testing his change there and if its validated, opens a PR to merge into the `next` branch.
+The **Developer** should also add the label 'Verified on Dev' once he has verified his fix on on https://dev.circlesubi.id.
 
 ### Ready for Testing
 
@@ -81,6 +82,10 @@ When the Code for an Issue has been deployed onto the `next` branch, the issue w
 This Status indicates that the Requester of the Issue can now test/verify the result of the Issue on https://next.circlesubi.id.
 
 At this point the Issue should also be assigned to the person that needs to do the testing/verification of the change.
+
+The **Developer** should also add the label 'Verified on Next' once he has verified his fix on on https://next.circlesubi.id.
+
+**The Requester of the Issue should only test IF he sees the flag 'Verified on Next' on the Issue.**
 
 ### Reopened
 
