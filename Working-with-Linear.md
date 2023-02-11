@@ -148,7 +148,7 @@ link this pull request to these Issues in Linear.
 
 ### Close Issues from commits
 
-When you publish a commit that contains one of [Linear's Magic Words](https://linear.app/docs/github?tabs=a6a602ed719a#link-prs) (non-case-sensitive) followed by an Issue ID, the issue will be (1) moved to In Progress when the branch is pushed, and closed when the branch is merged into the default branch.
+When you publish a commit that contains one of [Linear's Magic Words](https://linear.app/docs/github?tabs=a6a602ed719a#link-prs) (non-case-sensitive) followed by an Issue ID, the issue will be moved to In Progress when the branch is pushed, and closed when the branch is merged into the default branch.
 
 > `close`, `closes`, `closed`, `closing fix`, `fixes`, `fixed`, `fixing resolve`, `resolves`, `resolved`, `resolving complete`, `completes`, `completed`, `completing`
 
