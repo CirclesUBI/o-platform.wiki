@@ -30,11 +30,14 @@ First of all you need an Account on https://translations.circlesubi.id.
 
 ### How to use the Translation Tool
 
-1. When you are Logged into https://translations.circlesubi.id, by clicking on 'Dashboard' you will see the O-Platform/dev Project. Click on 'dev':
+1. When you are Logged into https://translations.circlesubi.id, by clicking on 'Dashboard' you will see the O-Platform/dev Project. Click on 'dev' and then on the Language you want to change:
 
   
 <img width="994" alt="1clickondev" src="https://user-images.githubusercontent.com/40859/228216762-c390dfb0-da64-478f-8cea-14af698277c9.png">
 
+***
+
+<img width="1100" alt="Screenshot 2023-03-28 at 13 19 33" src="https://user-images.githubusercontent.com/40859/228220755-e637d85d-6a2c-4969-bf4c-f902403e055e.png">
 
 ***
 
@@ -60,7 +63,7 @@ First of all you need an Account on https://translations.circlesubi.id.
    4. Search for another String
 
    
-<img width="1365" alt="4translateandmore" src="https://user-images.githubusercontent.com/40859/228216897-3788c5a6-50de-4ad7-ab55-c9b0a1e7d18e.png">
+<img width="1558" alt="Screenshot 2023-03-28 at 13 20 08" src="https://user-images.githubusercontent.com/40859/228220797-b42059a0-d81b-4b1b-baf0-24ebe599c24b.png">
 
 
 ***
