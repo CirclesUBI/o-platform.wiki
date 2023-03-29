@@ -1,6 +1,6 @@
 - [CirclesUBI Translation Tool](#circlesubi-translation-tool)
   - [What is it?](#what-is-it)
-  - [Where is it2?](#where-is-it2)
+  - [Where is it?](#where-is-it)
   - [How to get Access](#how-to-get-access)
   - [How to use the Translation Tool](#how-to-use-the-translation-tool)
 - [How do my changes get into the App?](#how-do-my-changes-get-into-the-app)
@@ -15,7 +15,7 @@ We use a Translation Tool called 'Weblate' in order to translate all the static 
 
 In this tool you can search for Text of the Strings or their internal identifier and Change the Text for the Languages we have installed. Currently this is: en(English), id(Indonesian)
 
-### Where is it2?
+### Where is it?
 
 https://translations.circlesubi.id/
 
