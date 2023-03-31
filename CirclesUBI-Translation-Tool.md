@@ -73,7 +73,7 @@ First of all you need an Account on https://translations.circlesubi.id.
 
 The Translation Tool automatically 'sends' the changes to the App a little while after you click 'save'.
 
-Due to Caching and some internal network operations, it could take up to 5 Minutes for your changes to show up.
+Due to some internal network operations, it could take up to 5 Minutes for your changes to show up.
 
 THE CHANGES WILL ONLY REFLECT AUTOMATICALLY ON dev.circlesubi.id AND ON next.circlesubi.id
 
